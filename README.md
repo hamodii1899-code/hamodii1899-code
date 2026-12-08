@@ -9,11 +9,11 @@
 
 ### Tech
 
-**AI / ML:** Python, PyTorch, TensorFlow, Scikit-learn, Hugging Face Transformers, computer vision, NLP
-**Web:** Next.js, React, TypeScript, Node.js, Express, Tailwind CSS
-**Mobile:** Flutter
-**Data:** SQL Server, MongoDB
-**Tools:** Git, GitHub, Google Colab, Jupyter
+- **AI / ML:** Python, PyTorch, TensorFlow, Scikit-learn, Hugging Face Transformers, computer vision, NLP
+- **Web:** Next.js, React, TypeScript, Node.js, Express, Tailwind CSS
+- **Mobile:** Flutter
+- **Data:** SQL Server, MongoDB
+- **Tools:** Git, GitHub, Google Colab, Jupyter
 
 ### Featured project
 

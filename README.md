@@ -1,0 +1,21 @@
+## Hi, I'm Mohamed Al-Mawaldi 👋
+
+**AI Engineer | Full-Stack Developer** based in Damascus, Syria.
+
+- 💼 AI Engineer at **Shamma Consultancy**, building production web applications with Next.js, React, TypeScript and SQL Server
+- 🎓 Bachelor of Artificial Intelligence Engineering, Arab International University (2026)
+- 🧠 Interested in computer vision, NLP and putting AI into real products
+- 📫 hamodii1899@gmail.com
+
+### Tech
+
+**AI / ML:** Python, PyTorch, TensorFlow, Scikit-learn, Hugging Face Transformers, computer vision, NLP
+**Web:** Next.js, React, TypeScript, Node.js, Express, Tailwind CSS
+**Mobile:** Flutter
+**Data:** SQL Server, MongoDB
+**Tools:** Git, GitHub, Google Colab, Jupyter
+
+### Featured project
+
+**[Skin Disease AI Platform](https://github.com/hamodii1899-code/skin-disease-ai-platform)** (graduation project)
+A mobile platform for AI skin disease diagnosis: a Flutter app, a Node.js backend and Python AI services for image diagnosis (EfficientNet), symptom analysis (BERT), blood detection, a medical chatbot (FLAN-T5 with retrieval) and toxic comment filtering.

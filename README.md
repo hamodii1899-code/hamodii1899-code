@@ -5,7 +5,7 @@
 - 💼 AI Engineer at **Shamma Consultancy**, building production web applications with Next.js, React, TypeScript and SQL Server
 - 🎓 Bachelor of Artificial Intelligence Engineering, Arab International University (2026)
 - 🧠 Interested in computer vision, NLP and putting AI into real products
-- 📫 hamodii1899@gmail.com
+- 📫 mohamedalmawaldi1@gmail.com
 
 ### Tech
 
